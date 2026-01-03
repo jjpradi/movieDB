@@ -1,0 +1,26 @@
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.bg {
+  background-color: black;
+  max-height: 100vh;
+}
+
+.number-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+align-items: center;
+  width: 70vw;
+}
+
+.pagination {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}

@@ -1,0 +1,21 @@
+.cast-list {
+  display: flex;
+  flex-direction: row;
+
+  justify-content: space-around;
+  align-items: center;
+  overflow-x: scroll;
+
+  
+}
+
+.bg {
+  height: 100%;
+  background-color: black;
+}
+
+.crew-bg {
+  height: 100%;
+  background-color: black;
+  color: #ffff;
+}

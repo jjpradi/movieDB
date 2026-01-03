@@ -1,0 +1,35 @@
+.nav-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: blue;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+* {
+  margin-top: 0px;
+}
+
+.input-feature {
+}
+.button-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+* {
+}
+
+@media (max-width: 767px) {
+  .input-feature {
+    display: none;
+  }
+
+  .nav-bar {
+    font-size: 7px;
+    max-width: 100vw;
+  }
+}
